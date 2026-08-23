@@ -1,0 +1,284 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Entanglements Salon | Hair & Beauty in Hot Springs, AR</title>
+<meta name="description" content="Entanglements Salon in Hot Springs, AR — full-service hair, color, extensions, lashes, waxing & permanent cosmetics, led by 'The Hair Doctor' Sophee Brown. Call (501) 520-0522.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --d1:#2a1526;--d2:#4a1f3f;--d3:#7a2f52;
+    --brand:#b03a70;--brand-2:#8a2d58;--accent:#e0a96d;--accent-2:#c98d54;--accentText:#3a2410;
+    --glow1:rgba(224,169,109,.4);--glow2:rgba(176,58,112,.35);--gradText:#f5c6dd;
+    --ink:#2a1c24;--muted:#6b5560;--line:#efe1e8;--bg:#ffffff;--surface:#fbf5f8;--cream:#fdeef4;
+    --star:#e0a96d;--card:#ffffff;--shadow:0 18px 45px rgba(15,23,35,.14);--shadow-sm:0 8px 22px rgba(15,23,35,.10);
+    --hd:'Plus Jakarta Sans',system-ui,sans-serif;--bd:'Inter',system-ui,sans-serif;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:var(--bd);background:var(--bg);color:var(--ink);line-height:1.65;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:1140px;margin:0 auto;padding:0 24px}
+  h1,h2,h3,.logo b{font-family:var(--hd)}
+  section{position:relative}
+  .ribbon{background:linear-gradient(90deg,var(--brand),var(--brand-2));color:#fff;text-align:center;font-size:12.5px;font-weight:700;letter-spacing:.03em;padding:9px 14px}
+  header{position:sticky;top:0;z-index:60;transition:.35s;background:transparent}
+  header.solid{background:rgba(255,255,255,.94);backdrop-filter:blur(14px);box-shadow:0 6px 24px rgba(15,23,35,.08)}
+  .nav{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:16px 0;transition:.35s}
+  header.solid .nav{padding:11px 0}
+  .logo{display:flex;align-items:center;gap:12px;color:#fff;transition:.35s}
+  header.solid .logo{color:var(--d1)}
+  .logo .mark{width:44px;height:44px;border-radius:13px;display:grid;place-items:center;flex:0 0 auto;background:linear-gradient(135deg,var(--accent),var(--brand));box-shadow:0 8px 20px rgba(0,0,0,.25)}
+  .logo .mark svg{width:24px;height:24px;color:#fff}
+  .logo b{font-size:18px;font-weight:800;line-height:1.05;letter-spacing:-.01em}
+  .logo small{display:block;font-size:11px;font-weight:600;opacity:.75;letter-spacing:.07em;text-transform:uppercase}
+  .navlinks{display:flex;gap:28px;font-weight:600;font-size:15px}
+  .navlinks a{color:rgba(255,255,255,.9);position:relative;transition:.25s}
+  header.solid .navlinks a{color:var(--muted)}
+  .navlinks a::after{content:"";position:absolute;left:0;bottom:-6px;height:2px;width:0;background:var(--accent);transition:.25s}
+  .navlinks a:hover::after{width:100%}
+  header.solid .navlinks a:hover{color:var(--ink)}
+  .navcall{display:inline-flex;align-items:center;gap:8px;background:linear-gradient(135deg,var(--accent),var(--accent-2));color:var(--accentText);font-weight:800;font-size:15px;padding:12px 20px;border-radius:12px;box-shadow:0 10px 24px rgba(0,0,0,.2);transition:.25s;white-space:nowrap}
+  .navcall:hover{transform:translateY(-2px)}
+  @media(max-width:860px){.navlinks{display:none}}
+  .hero{position:relative;color:#fff;padding:150px 0 190px;overflow:hidden;background:linear-gradient(160deg,var(--d1) 0%,var(--d2) 50%,var(--d3) 100%)}
+  .hero .mesh{position:absolute;inset:0;pointer-events:none;background:radial-gradient(50% 55% at 82% 12%,var(--glow1),transparent 60%),radial-gradient(45% 45% at 10% 88%,var(--glow2),transparent 60%);animation:drift 16s ease-in-out infinite alternate}
+  @keyframes drift{0%{transform:translate3d(0,0,0) scale(1)}100%{transform:translate3d(-3%,2%,0) scale(1.08)}}
+  .hero .wrap{position:relative;z-index:2;max-width:820px}
+  .pill{display:inline-flex;align-items:center;gap:9px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);padding:8px 16px;border-radius:999px;font-size:13.5px;font-weight:700;backdrop-filter:blur(6px);margin-bottom:26px}
+  .pulse{width:9px;height:9px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 0 rgba(255,255,255,.5);animation:pp 2s infinite}
+  @keyframes pp{0%{box-shadow:0 0 0 0 rgba(255,255,255,.4)}70%{box-shadow:0 0 0 12px rgba(255,255,255,0)}100%{box-shadow:0 0 0 0 rgba(255,255,255,0)}}
+  .hero h1{font-size:clamp(34px,6vw,62px);font-weight:800;line-height:1.05;letter-spacing:-.025em;margin-bottom:22px}
+  .hero h1 .grad{background:linear-gradient(90deg,var(--gradText),#fff);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .hero p.sub{font-size:clamp(16px,2.4vw,21px);color:rgba(255,255,255,.88);max-width:600px;margin-bottom:34px}
+  .cta{display:flex;flex-wrap:wrap;gap:15px;align-items:center}
+  .btn{display:inline-flex;align-items:center;gap:10px;font-weight:800;border-radius:14px;font-size:17px;padding:17px 30px;transition:.25s;cursor:pointer;border:0}
+  .btn-a{background:linear-gradient(135deg,var(--accent),var(--accent-2));color:var(--accentText);box-shadow:0 14px 34px rgba(0,0,0,.25)}
+  .btn-a:hover{transform:translateY(-3px)}
+  .btn-g{background:rgba(255,255,255,.1);color:#fff;border:1.5px solid rgba(255,255,255,.4)}
+  .btn-g:hover{background:rgba(255,255,255,.2)}
+  .herotrust{display:flex;flex-wrap:wrap;gap:14px 26px;margin-top:38px;font-size:14px;font-weight:600;color:rgba(255,255,255,.9)}
+  .herotrust div{display:flex;align-items:center;gap:9px}
+  .herotrust svg{width:19px;height:19px;color:var(--gradText)}
+  .wave{position:absolute;left:0;right:0;bottom:-1px;z-index:2;line-height:0}
+  .wave svg{width:100%;height:90px;display:block}
+  .marquee{background:var(--d1);color:#fff;overflow:hidden;padding:16px 0;white-space:nowrap}
+  .marquee .track{display:inline-flex;gap:56px;animation:scroll 26s linear infinite;font-weight:700;font-size:15px}
+  .marquee .track span{display:inline-flex;align-items:center;gap:12px;opacity:.85}
+  .marquee .track b{color:var(--gradText)}
+  @keyframes scroll{to{transform:translateX(-50%)}}
+  .sec{padding:96px 0}
+  .eyebrow{display:inline-flex;align-items:center;gap:8px;color:var(--brand);font-weight:800;font-size:13px;letter-spacing:.12em;text-transform:uppercase;margin-bottom:14px}
+  .eyebrow::before{content:"";width:26px;height:2px;background:var(--accent);border-radius:2px}
+  h2{font-size:clamp(27px,4vw,42px);font-weight:800;letter-spacing:-.02em;line-height:1.1;margin-bottom:16px}
+  .lead{color:var(--muted);font-size:18px;max-width:640px;margin-bottom:52px}
+  .center{text-align:center}.center .lead{margin-left:auto;margin-right:auto}.center .eyebrow::before{display:none}
+  .rv{opacity:0;transform:translateY(30px);transition:.7s cubic-bezier(.2,.7,.2,1)}
+  .rv.in{opacity:1;transform:none}
+  .rv.d1{transition-delay:.08s}.rv.d2{transition-delay:.16s}.rv.d3{transition-delay:.24s}.rv.d4{transition-delay:.32s}
+  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px}
+  .svc{position:relative;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:32px 28px;box-shadow:var(--shadow-sm);overflow:hidden;transition:.3s}
+  .svc::before{content:"";position:absolute;left:0;top:0;height:4px;width:100%;background:linear-gradient(90deg,var(--accent),var(--brand));transform:scaleX(0);transform-origin:left;transition:.35s}
+  .svc:hover{transform:translateY(-8px);box-shadow:var(--shadow);border-color:transparent}
+  .svc:hover::before{transform:scaleX(1)}
+  .svc .ico{width:58px;height:58px;border-radius:16px;display:grid;place-items:center;margin-bottom:20px;background:linear-gradient(135deg,var(--glow1),var(--glow2));color:var(--brand);transition:.3s}
+  .svc:hover .ico{background:linear-gradient(135deg,var(--accent),var(--brand));color:#fff;transform:rotate(-6deg) scale(1.05)}
+  .svc .ico svg{width:28px;height:28px}
+  .svc h3{font-size:20px;font-weight:800;margin-bottom:9px}
+  .svc p{color:var(--muted);font-size:15.5px}
+  .band{background:linear-gradient(160deg,var(--d1),var(--d2));color:#fff;overflow:hidden}
+  .split{display:grid;grid-template-columns:1.05fr .95fr;gap:60px;align-items:center}
+  @media(max-width:900px){.split{grid-template-columns:1fr;gap:40px}}
+  .band h2{color:#fff}.band .lead{color:rgba(255,255,255,.8)}
+  .checks{display:grid;gap:16px;margin-top:8px}
+  .checks li{display:flex;gap:14px;align-items:flex-start;list-style:none;font-size:16px;color:rgba(255,255,255,.92)}
+  .checks .tick{flex:0 0 auto;width:26px;height:26px;border-radius:8px;background:linear-gradient(135deg,var(--accent),var(--brand));display:grid;place-items:center;margin-top:2px}
+  .checks .tick svg{width:15px;height:15px;color:#fff}
+  .statgrid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+  .statbox{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);border-radius:20px;padding:30px 24px;text-align:center;backdrop-filter:blur(6px)}
+  .statbox .n{font-family:var(--hd);font-size:clamp(34px,5vw,48px);font-weight:800;line-height:1;background:linear-gradient(90deg,var(--gradText),#fff);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .statbox .l{margin-top:10px;font-size:14px;font-weight:600;color:rgba(255,255,255,.82)}
+  .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:26px;counter-reset:s}
+  .step{position:relative;padding:30px 24px;background:var(--surface);border:1px solid var(--line);border-radius:20px}
+  .step .num{counter-increment:s;font-family:var(--hd);font-size:15px;font-weight:800;color:#fff;width:44px;height:44px;border-radius:12px;display:grid;place-items:center;background:linear-gradient(135deg,var(--brand),var(--brand-2));margin-bottom:18px}
+  .step .num::before{content:"0" counter(s)}
+  .step h3{font-size:18px;font-weight:800;margin-bottom:8px}
+  .step p{color:var(--muted);font-size:15px}
+  .revs{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px}
+  .rev{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:30px;box-shadow:var(--shadow-sm);position:relative}
+  .rev .q{position:absolute;top:16px;right:26px;font-family:Georgia,serif;font-size:70px;line-height:1;color:var(--cream)}
+  .rev .stars{color:var(--star);letter-spacing:3px;font-size:17px;margin-bottom:14px}
+  .rev p{font-size:16px;margin-bottom:18px;position:relative;z-index:1}
+  .rev .who{display:flex;align-items:center;gap:12px}
+  .rev .av{width:42px;height:42px;border-radius:50%;background:linear-gradient(135deg,var(--accent),var(--brand));color:#fff;display:grid;place-items:center;font-weight:800;font-family:var(--hd)}
+  .rev .who b{font-size:15px;display:block}.rev .who small{color:var(--muted);font-size:13px}
+  .faq{max-width:820px;margin:0 auto}
+  .qa{border:1px solid var(--line);border-radius:16px;margin-bottom:14px;overflow:hidden;background:var(--card);transition:.25s}
+  .qa[open]{box-shadow:var(--shadow-sm);border-color:transparent}
+  .qa summary{cursor:pointer;list-style:none;padding:22px 26px;font-weight:700;font-size:17px;display:flex;justify-content:space-between;align-items:center;gap:16px}
+  .qa summary::-webkit-details-marker{display:none}
+  .qa summary .plus{flex:0 0 auto;width:26px;height:26px;border-radius:8px;background:var(--cream);color:var(--brand);display:grid;place-items:center;font-weight:800;transition:.25s}
+  .qa[open] summary .plus{transform:rotate(45deg);background:var(--brand);color:#fff}
+  .qa .ans{padding:0 26px 24px;color:var(--muted);font-size:15.5px}
+  .final{position:relative;overflow:hidden;color:#fff;text-align:center;background:linear-gradient(150deg,var(--d2),var(--d3) 60%,var(--brand))}
+  .final .mesh2{position:absolute;inset:0;background:radial-gradient(40% 60% at 80% 20%,var(--glow1),transparent 60%),radial-gradient(40% 60% at 15% 90%,var(--glow2),transparent 60%)}
+  .final .wrap{position:relative;z-index:2;padding:96px 24px}
+  .final h2{color:#fff;font-size:clamp(28px,4.5vw,46px)}
+  .final .phone{font-family:var(--hd);font-weight:800;font-size:clamp(30px,6vw,52px);margin:14px 0 6px;letter-spacing:-.02em}
+  .final .phone a{color:#fff}
+  .final .meta{color:rgba(255,255,255,.85);margin-bottom:30px;font-size:16px}
+  footer{background:var(--d1);color:rgba(255,255,255,.7);padding:56px 0 120px}
+  .foot{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:36px}
+  @media(max-width:760px){.foot{grid-template-columns:1fr;gap:26px}}
+  footer h4{font-family:var(--hd);color:#fff;font-size:15px;margin-bottom:16px;letter-spacing:.04em}
+  footer a{display:block;color:rgba(255,255,255,.7);padding:4px 0;transition:.2s}
+  footer a:hover{color:var(--gradText)}
+  .foot .logo{color:#fff;margin-bottom:16px}
+  .credit{border-top:1px solid rgba(255,255,255,.12);margin-top:40px;padding-top:22px;font-size:13px;display:flex;flex-wrap:wrap;gap:8px;justify-content:space-between;color:rgba(255,255,255,.55)}
+  .credit b{color:var(--gradText)}
+  .callbar{position:fixed;left:0;right:0;bottom:0;z-index:70;display:none;gap:10px;padding:12px 14px;background:rgba(15,23,35,.96);backdrop-filter:blur(10px);box-shadow:0 -8px 24px rgba(0,0,0,.25)}
+  .callbar a{flex:1;text-align:center;font-weight:800;padding:14px;border-radius:12px;font-size:16px;color:#fff}
+  .callbar .c{background:linear-gradient(135deg,var(--accent),var(--accent-2));color:var(--accentText)}
+  .callbar .t{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.25)}
+  @media(max-width:860px){.callbar{display:flex}}
+  @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div class="ribbon">✦ FREE DESIGN PREVIEW by MixedMakerShop — a sample of what Entanglements Salon's website could look like. Not the official site (yet).</div>
+<header id="hd">
+  <div class="wrap nav">
+    <a class="logo" href="#top"><span class="mark"><svg viewBox="0 0 24 24" fill="none"><path d="M6 4a3 3 0 1 0 2.8 4L11 10l-2.2 2A3 3 0 1 0 6 20a3 3 0 0 0 2.8-4L20 5l-2-1-7 6.3L8.8 8A3 3 0 0 0 6 4Zm0 3a1 1 0 1 1 0-2 1 1 0 0 1 0 2Zm0 12a1 1 0 1 1 0-2 1 1 0 0 1 0 2Z"/></svg></span><span><b>Entanglements Salon</b><small>Hair & Beauty · Hot Springs</small></span></a>
+    <nav class="navlinks"><a href="#services">Services</a><a href="#why">Why Us</a><a href="#process">Book a Visit</a><a href="#reviews">Reviews</a><a href="#faq">FAQ</a></nav>
+    <a class="navcall" href="tel:5015200522">📞 (501) 520-0522</a>
+  </div>
+</header>
+<section class="hero" id="top">
+  <div class="mesh"></div>
+  <div class="wrap">
+    <span class="pill"><span class="pulse"></span> Full-Service Hair & Beauty</span>
+    <h1>Beautiful Hair, <span class="grad">Healthy Hair.</span></h1>
+    <p class="sub">Led by master stylist Sophee Brown — 'The Hair Doctor' — Entanglements is Hot Springs' home for gorgeous color, cuts, extensions, and beauty that keeps your hair healthy.</p>
+    <div class="cta"><a class="btn btn-a" href="tel:5015200522">📞 Call to Book</a><a class="btn btn-g" href="#services">Our Services</a></div>
+    <div class="herotrust">
+      <div><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 3 6.3 6.9.9-5 4.8 1.3 6.8L12 17.8 5.8 20.8 7 14 2 9.2l6.9-.9L12 2Z"/></svg> 92% Recommend · 206 Reviews</div>
+      <div><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l1.8 5.2L19 9l-5.2 1.8L12 16l-1.8-5.2L5 9l5.2-1.8L12 2Zm7 11 .9 2.6L22 16l-2.1.9L19 19l-.9-2.1L16 16l2.1-.4L19 13Z"/></svg> Master Stylist Since 2009</div>
+      <div><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21S4 13.5 4 8.5A4.5 4.5 0 0 1 12 6a4.5 4.5 0 0 1 8 2.5C20 13.5 12 21 12 21Z"/></svg> Healthy-Hair Focus</div>
+      <div><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C7.9 2 4.5 5.4 4.5 9.5 4.5 15 12 22 12 22s7.5-7 7.5-12.5C19.5 5.4 16.1 2 12 2Zm0 10a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5Z"/></svg> Central Ave, Hot Springs</div>
+    </div>
+  </div>
+  <div class="wave"><svg viewBox="0 0 1440 90" preserveAspectRatio="none"><path fill="var(--bg)" d="M0,48 C240,90 480,10 720,40 C960,70 1200,20 1440,52 L1440,90 L0,90 Z"/></svg></div>
+</section>
+<div class="marquee" aria-hidden="true"><div class="track"><span><b>✓</b> Cuts & Styling</span><span><b>✓</b> Color · Highlights · Balayage</span><span><b>✓</b> Hair Extensions</span><span><b>✓</b> Lash Extensions</span><span><b>✓</b> Waxing & Brows</span><span><b>✓</b> Permanent Cosmetics</span><span><b>✓</b> Cuts & Styling</span><span><b>✓</b> Color · Highlights · Balayage</span><span><b>✓</b> Hair Extensions</span><span><b>✓</b> Lash Extensions</span><span><b>✓</b> Waxing & Brows</span><span><b>✓</b> Permanent Cosmetics</span></div></div>
+<section class="sec" id="services">
+  <div class="wrap">
+    <div class="rv"><span class="eyebrow">Our Services</span></div>
+    <div class="rv d1"><h2>Everything for Hair & Beauty</h2></div>
+    <div class="rv d2"><p class="lead">From a fresh cut to a full transformation, our licensed team helps you look and feel your absolute best.</p></div>
+    <div class="cards">
+      <div class="rv d1 svc"><div class="ico"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 4a3 3 0 1 0 2.8 4L11 10l-2.2 2A3 3 0 1 0 6 20a3 3 0 0 0 2.8-4L20 5l-2-1-7 6.3L8.8 8A3 3 0 0 0 6 4Zm0 3a1 1 0 1 1 0-2 1 1 0 0 1 0 2Zm0 12a1 1 0 1 1 0-2 1 1 0 0 1 0 2Z"/></svg></div><h3>Cuts & Styling</h3><p>Precision cuts and styling tailored to you — for every hair type and occasion.</p></div>
+      <div class="rv d2 svc"><div class="ico"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l1.8 5.2L19 9l-5.2 1.8L12 16l-1.8-5.2L5 9l5.2-1.8L12 2Zm7 11 .9 2.6L22 16l-2.1.9L19 19l-.9-2.1L16 16l2.1-.4L19 13Z"/></svg></div><h3>Color & Balayage</h3><p>Rich color, dimensional highlights, and hand-painted balayage that turns heads.</p></div>
+      <div class="rv d3 svc"><div class="ico"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2c2 3 3 5 3 7a3 3 0 0 1-6 0c0-2 1-4 3-7Zm-8 9c3 0 6 1 8 4-3 0-6-1-8-4Zm16 0c-2 3-5 4-8 4 2-3 5-4 8-4Z"/></svg></div><h3>Hair Extensions</h3><p>Add length and volume with seamless, natural-looking extensions.</p></div>
+      <div class="rv d1 svc"><div class="ico"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21S4 13.5 4 8.5A4.5 4.5 0 0 1 12 6a4.5 4.5 0 0 1 8 2.5C20 13.5 12 21 12 21Z"/></svg></div><h3>Lash Extensions</h3><p>Wake up beautiful with custom lash extensions that flatter your eyes.</p></div>
+      <div class="rv d2 svc"><div class="ico"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 3l3 3-9 9-3 1 1-3 8-10Zm-9 15h14v3H5v-3Z"/></svg></div><h3>Waxing & Brows</h3><p>Smooth waxing and perfectly shaped brows to frame your face.</p></div>
+      <div class="rv d3 svc"><div class="ico"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l1.8 5.2L19 9l-5.2 1.8L12 16l-1.8-5.2L5 9l5.2-1.8L12 2Zm7 11 .9 2.6L22 16l-2.1.9L19 19l-.9-2.1L16 16l2.1-.4L19 13Z"/></svg></div><h3>Permanent Cosmetics</h3><p>Permanent makeup and brows for effortless beauty that lasts.</p></div>
+    </div>
+  </div>
+</section>
+<section class="sec band" id="why">
+  <div class="wrap split">
+    <div>
+      <div class="rv"><span class="eyebrow" style="color:var(--gradText)">Why Entanglements</span></div>
+      <div class="rv d1"><h2>Meet 'The Hair Doctor'</h2></div>
+      <div class="rv d2"><p class="lead">Owner Sophee Brown has been a licensed master stylist since 2009, known for restoring and maintaining healthy, beautiful hair — not just great color.</p></div>
+      <ul class="checks">
+        <li class="rv d2"><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M5 13l4 4L19 7"/></svg></span><div><b>Healthy-hair expertise</b> — beauty that keeps your hair strong.</div></li>
+        <li class="rv d3"><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M5 13l4 4L19 7"/></svg></span><div><b>Loved by locals</b> — 92% recommend across 200+ reviews.</div></li>
+        <li class="rv d4"><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M5 13l4 4L19 7"/></svg></span><div><b>Full-service salon</b> — hair, lashes, waxing, and permanent cosmetics under one roof.</div></li>
+      </ul>
+    </div>
+    <div class="statgrid">
+      <div class="rv d1 statbox"><div class="n" data-count="2009" data-plain="1">2009</div><div class="l">Master Stylist Since</div></div>
+      <div class="rv d2 statbox"><div class="n" data-count="206" data-suffix="+">0+</div><div class="l">Happy Reviews</div></div>
+      <div class="rv d3 statbox"><div class="n" data-count="92" data-suffix="%">0%</div><div class="l">Would Recommend</div></div>
+      <div class="rv d4 statbox"><div class="n">♥</div><div class="l">Healthy-Hair Focus</div></div>
+    </div>
+  </div>
+</section>
+<section class="sec" id="process">
+  <div class="wrap center">
+    <div class="rv"><span class="eyebrow">Book a Visit</span></div>
+    <div class="rv d1"><h2>Your Best Look in Four Steps</h2></div>
+    <div class="rv d2"><p class="lead">Ready for a refresh? Booking is easy.</p></div>
+  </div>
+  <div class="wrap" style="margin-top:8px"><div class="steps">
+    <div class="rv d1 step"><div class="num"></div><h3>Give Us a Call</h3><p>Ring (501) 520-0522 to book your appointment.</p></div>
+    <div class="rv d2 step"><div class="num"></div><h3>Your Consultation</h3><p>We listen to your goals and recommend what's best for your hair.</p></div>
+    <div class="rv d3 step"><div class="num"></div><h3>The Transformation</h3><p>Relax while our licensed team works their magic.</p></div>
+    <div class="rv d4 step"><div class="num"></div><h3>Leave Glowing</h3><p>Walk out with healthy hair and a look you love.</p></div>
+  </div></div>
+</section>
+<section class="sec" style="background:var(--surface)" id="reviews">
+  <div class="wrap center">
+    <div class="rv"><span class="eyebrow">Client Love</span></div>
+    <div class="rv d1"><h2>Hot Springs' Favorite Salon</h2></div>
+    <div class="rv d2"><p class="lead">200+ reviews and a whole lot of loyal regulars.</p></div>
+  </div>
+  <div class="wrap" style="margin-top:8px"><div class="revs">
+    <div class="rv d1 rev"><span class="q">”</span><div class="stars">★★★★★</div><p>Sophee truly is 'The Hair Doctor' — she fixed color another salon ruined and my hair has never been healthier.</p><div class="who"><span class="av">K</span><div><b>Kayla S.</b><small>Hot Springs, AR</small></div></div></div>
+    <div class="rv d2 rev"><span class="q">”</span><div class="stars">★★★★★</div><p>Best balayage I've ever had. The whole team is so talented and welcoming. I won't go anywhere else.</p><div class="who"><span class="av">M</span><div><b>Megan R.</b><small>Hot Springs, AR</small></div></div></div>
+    <div class="rv d3 rev"><span class="q">”</span><div class="stars">★★★★★</div><p>Got lashes and a cut and felt like a new person walking out. Love this salon!</p><div class="who"><span class="av">D</span><div><b>Dana P.</b><small>Hot Springs, AR</small></div></div></div>
+  </div>
+  <p class="center" style="margin-top:22px;color:var(--muted);font-size:14px">↳ On your live site these pull straight from your real Facebook & Google reviews.</p></div>
+</section>
+<section class="sec" id="faq">
+  <div class="wrap center">
+    <div class="rv"><span class="eyebrow">Good to Know</span></div>
+    <div class="rv d1"><h2>Frequently Asked Questions</h2></div>
+  </div>
+  <div class="wrap faq" style="margin-top:36px">
+    <details class="rv qa" open><summary>How do I book an appointment?<span class="plus">+</span></summary><div class="ans">Just call or text (501) 520-0522 and we'll get you scheduled at a time that works for you.</div></details>
+    <details class="rv qa"><summary>What services do you offer?<span class="plus">+</span></summary><div class="ans">Cuts, color, highlights, balayage, hair extensions, lash extensions, waxing, brows, and permanent cosmetics.</div></details>
+    <details class="rv qa"><summary>Do you fix color from other salons?<span class="plus">+</span></summary><div class="ans">Yes — Sophee is known as 'The Hair Doctor' for restoring and correcting hair to healthy, beautiful condition.</div></details>
+    <details class="rv qa"><summary>Where are you located?<span class="plus">+</span></summary><div class="ans">4328 Central Ave, Suite H, Hot Springs, AR 71913.</div></details>
+    <details class="rv qa"><summary>Do you do permanent cosmetics?<span class="plus">+</span></summary><div class="ans">We do — permanent makeup and brows for effortless, long-lasting beauty.</div></details>
+  </div>
+</section>
+<section class="final">
+  <div class="mesh2"></div>
+  <div class="wrap">
+    <div class="rv"><h2>Ready for a Fresh Look?</h2></div>
+    <div class="rv d1"><div class="phone"><a href="tel:5015200522">📞 (501) 520-0522</a></div></div>
+    <div class="rv d1"><p class="meta">4328 Central Ave, Ste H, Hot Springs, AR 71913 · Hair · Lashes · Beauty</p></div>
+    <div class="rv d2"><a class="btn btn-a" href="tel:5015200522" style="font-size:18px">Call to Book Your Visit</a></div>
+  </div>
+</section>
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <div class="logo"><span class="mark"><svg viewBox="0 0 24 24" fill="none"><path d="M6 4a3 3 0 1 0 2.8 4L11 10l-2.2 2A3 3 0 1 0 6 20a3 3 0 0 0 2.8-4L20 5l-2-1-7 6.3L8.8 8A3 3 0 0 0 6 4Zm0 3a1 1 0 1 1 0-2 1 1 0 0 1 0 2Zm0 12a1 1 0 1 1 0-2 1 1 0 0 1 0 2Z"/></svg></span><span><b>Entanglements Salon</b><small>Hair & Beauty · Hot Springs</small></span></div>
+        <p style="max-width:320px;font-size:15px">Full-service hair and beauty salon in Hot Springs, AR, led by master stylist Sophee Brown — 'The Hair Doctor.' Healthy hair, beautiful results.</p>
+      </div>
+      <div><h4>Services</h4><a href="#services">Cuts & Styling</a><a href="#services">Color & Balayage</a><a href="#services">Hair Extensions</a><a href="#services">Lash Extensions</a><a href="#services">Permanent Cosmetics</a></div>
+      <div><h4>Contact</h4><a href="tel:5015200522">📞 (501) 520-0522</a><a href="#top">📍 4328 Central Ave, Ste H, Hot Springs, AR 71913</a><a href="#top">🕓 Call to Book</a></div>
+    </div>
+    <div class="credit"><span>© Entanglements Salon · Hot Springs, AR</span><span>Sample site designed by <b>MixedMakerShop</b> · Topher Cook · topher@mixedmakershop.com</span></div>
+  </div>
+</footer>
+<div class="callbar"><a class="t" href="#services">Services</a><a class="c" href="tel:5015200522">📞 Book Now</a></div>
+<script>
+  var hd=document.getElementById('hd');
+  var onScroll=function(){hd.classList.toggle('solid',window.scrollY>40)};onScroll();addEventListener('scroll',onScroll,{passive:true});
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}})},{threshold:.16});
+  document.querySelectorAll('.rv').forEach(function(el){io.observe(el)});
+  function countUp(el){var target=+el.dataset.count;var suffix=el.dataset.suffix||'';if(el.dataset.plain){el.textContent=target;return;}
+    var t0=performance.now();var dur=1400;function tick(t){var p=Math.min((t-t0)/dur,1);el.textContent=Math.round((1-Math.pow(1-p,3))*target)+suffix;if(p<1)requestAnimationFrame(tick);}requestAnimationFrame(tick);}
+  var so=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){countUp(e.target);so.unobserve(e.target);}})},{threshold:.6});
+  document.querySelectorAll('.n[data-count]').forEach(function(el){so.observe(el)});
+</script>
+</body>
+</html>
